@@ -1,6 +1,6 @@
 runtime: java25
 service: list
-entrypoint: java -jar list-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar list-all.jar
 automatic_scaling:
   max_concurrent_requests: 50
 handlers:
